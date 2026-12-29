@@ -1,0 +1,8 @@
+interface:
+  display_name: "SijoEdit Scrapbook Reel"
+  short_description: "Editorial scrapbook 9:16 beat-synced video editing style"
+  brand_color: "#F2C14E"
+  default_prompt: "Use $sijoedit-skill to edit the photos and videos in this folder into a stylized 9:16 scrapbook highlight reel."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+work/
+syncwork/
+.DS_Store
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.zip
